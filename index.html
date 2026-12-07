@@ -1291,7 +1291,7 @@ if(window.matchMedia("(hover:hover) and (pointer:fine)").matches){
   }, { passive: true });
 })();
 
-/* ---------- purchase popup: har 1 second naya naam, repeat nahi ---------- */
+/* ---------- purchase popup: har popup 5 second rahe, phir naya naam, repeat nahi ---------- */
 (function(){
   var popup = document.getElementById("buyPopup");
   if(!popup) return;
@@ -1330,8 +1330,11 @@ if(window.matchMedia("(hover:hover) and (pointer:fine)").matches){
       );
     }
   }
-  var startTimer = setTimeout(showPopup, 700);
-  var popupTimer = setInterval(showPopup, 1000);
+  var popupTimer = null;
+  var startTimer = setTimeout(function(){
+    showPopup();
+    popupTimer = setInterval(showPopup, 5000);
+  }, 700);
   document.getElementById("bpClose").addEventListener("click", function(){
     clearTimeout(startTimer);
     clearInterval(popupTimer);
