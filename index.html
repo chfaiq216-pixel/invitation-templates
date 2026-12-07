@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
 <link rel="icon" href="data:," />
-<title>Invitation Templates — 10 Premium Digital Designs</title>
+<title>Invitation Templates — 11 Premium Digital Designs</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Great+Vibes&family=Parisienne&family=Alex+Brush&family=Dancing+Script:wght@600;700&family=Italiana&family=Marcellus&family=Amiri:ital,wght@0,400;0,700;1,400&family=Josefin+Sans:wght@300;400;500;600&family=Jost:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
@@ -458,6 +458,33 @@ footer a{color:var(--gold);font-weight:600;text-decoration:none;padding:6px 0}
   .hero>*,.hero .spark,.trust-strip .track,.pv-inner,.closing::before,.closing::after,.card.pop-in{animation:none}
 }
 
+
+/* ---------- discount headline, prices, purchase popup ---------- */
+:root{--price:#0d7a43;--sale:#b4232f}
+@media (prefers-color-scheme: dark){:root{--price:#3ecf7a;--sale:#e05260}}
+.discount-bar{margin-top:14px;background:linear-gradient(90deg,#6d0f1d,#a31621 55%,#6d0f1d);color:#fff3d6;border:1px solid rgba(212,175,55,.65);border-radius:999px;overflow:hidden;padding:12px 0;box-shadow:0 14px 30px rgba(109,15,29,.3)}
+.discount-bar .track{display:flex;width:max-content;animation:ribbon 22s linear infinite;font-family:Cinzel,serif;font-size:.82rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;white-space:nowrap}
+.discount-bar b{color:#ffd94d}
+.hero-price{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 12px;margin-top:20px}
+.hero-price span{font-size:.78rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#e5c15c}
+.hero-price strong{font-family:"Cormorant Garamond",serif;font-size:2.1rem;line-height:1;color:#fbf3df}
+.hero-price s{color:#cdbd94;font-weight:600}
+.hero-price em{font-style:normal;font-size:.86rem;color:#cdbd94}
+.price-row{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 10px;padding:12px 14px;border:1px dashed var(--gold);border-radius:14px;background:color-mix(in srgb,var(--gold-2) 9%,var(--surface))}
+.price-now{font-family:"Cormorant Garamond",serif;font-size:1.95rem;font-weight:700;line-height:1;color:var(--price)}
+.price-was{text-decoration:line-through;color:var(--muted);font-weight:600;font-size:.98rem}
+.price-off{background:var(--sale);color:#fff;font-size:.7rem;font-weight:700;letter-spacing:.08em;padding:4px 9px;border-radius:999px}
+.price-note{width:100%;font-size:.79rem;color:var(--muted);letter-spacing:.02em}
+.buy-popup{position:fixed;left:16px;bottom:16px;z-index:65;display:flex;gap:11px;align-items:center;max-width:min(345px,calc(100vw - 32px));background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:16px;padding:12px 40px 12px 12px;box-shadow:0 22px 48px rgba(30,20,8,.32);opacity:0;transform:translateY(18px);pointer-events:none;transition:opacity .35s ease,transform .35s cubic-bezier(.2,.8,.2,1)}
+.buy-popup.show{opacity:1;transform:none;pointer-events:auto}
+.bp-avatar{flex:0 0 auto;width:46px;height:46px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:linear-gradient(145deg,#0d5c44,#04231b);color:#e5c15c;font-family:Cinzel,serif;font-weight:700;font-size:1.15rem;border:1.5px solid var(--gold-2)}
+.bp-text{font-size:.91rem;line-height:1.38}
+.bp-sub{font-size:.78rem;color:var(--muted);margin-top:2px}
+.bp-sub b{color:var(--price)}
+.bp-close{position:absolute;top:5px;right:5px;width:32px;height:32px;border:none;border-radius:50%;background:transparent;color:var(--muted);font-size:.95rem;line-height:1}
+@media (max-width:760px){.buy-popup{left:12px;bottom:80px}}
+@media (prefers-reduced-motion: reduce){.discount-bar .track{animation:none}.buy-popup{transition:none}}
+
 /* final overrides: content always visible, mobile hero spacing */
 .reveal,.reveal.in{opacity:1;transform:none}
 @media (max-width:760px){
@@ -474,6 +501,7 @@ footer a{color:var(--gold);font-weight:600;text-decoration:none;padding:6px 0}
 </style>
 
 <div class="wrap">
+  <div class="discount-bar" aria-label="Discount offer: sab templates par discount, har template sirf 1950 rupees"><div class="track"><span>Limited Time Discount ✦&nbsp; Sab Templates Par Discount ✦&nbsp; Original Price Rs 3,500 – Rs 4,450 ✦&nbsp; Ab Har Template Sirf <b>Rs 1,950</b> ✦&nbsp; </span><span>Limited Time Discount ✦&nbsp; Sab Templates Par Discount ✦&nbsp; Original Price Rs 3,500 – Rs 4,450 ✦&nbsp; Ab Har Template Sirf <b>Rs 1,950</b> ✦&nbsp; </span></div></div>
   <div class="topbar">
     <div class="brand">Digital <span>Invitation</span> Cards</div>
     <nav class="topnav"><a href="#templates">Designs</a><a href="#features">Features</a><a href="#order">Order</a><a href="#faq">Sawaal</a></nav>
@@ -483,11 +511,12 @@ footer a{color:var(--gold);font-weight:600;text-decoration:none;padding:6px 0}
   <header class="hero">
     <div>
       <h1>Shaadi Ka <em>Invitation,</em><br>Ab Ek Luxury Experience</h1>
-      <p>10 premium designs — har ek ka rang, font aur theme bilkul alag. 3D envelope khulta hai, gold scratch card se date reveal hoti hai, music bajta hai aur countdown chalta hai. Live demo khol kar khud dekhein, pasand aaye to WhatsApp par order kar dein.</p>
+      <p>11 premium designs — har ek ka rang, font aur theme bilkul alag. 3D envelope khulta hai, gold scratch card se date reveal hoti hai, music bajta hai aur countdown chalta hai. Live demo khol kar khud dekhein, pasand aaye to WhatsApp par order kar dein.</p>
       <div class="hero-ctas">
         <a class="btn btn-gold" href="#templates">Designs Dekhein</a>
         <a class="btn btn-wa" id="heroWa" href="#" target="_blank" rel="noopener">WhatsApp Par Order</a>
       </div>
+      <div class="hero-price"><span>Discount Price</span><strong>Rs 1,950</strong><s>Rs 3,500 – 4,450</s><em>sab 11 templates par</em></div>
       <div class="hero-points">
         <span><i></i>3D envelope opening</span>
         <span><i></i>Scratch &amp; reveal</span>
@@ -495,7 +524,7 @@ footer a{color:var(--gold);font-weight:600;text-decoration:none;padding:6px 0}
         <span><i></i>Map + WhatsApp RSVP</span>
       </div>
       <div class="hero-stats">
-        <div><b>10</b><span>Premium Designs</span></div>
+        <div><b>11</b><span>Premium Designs</span></div>
         <div><b>8+</b><span>Features Har Card Mein</span></div>
         <div><b>1</b><span>Link, Har Mehmaan Ke Liye</span></div>
       </div>
@@ -510,16 +539,16 @@ footer a{color:var(--gold);font-weight:600;text-decoration:none;padding:6px 0}
   <div class="trust-strip" aria-hidden="true"><div class="track"><span>Pehle Live Demo Dekhein ✦&nbsp; Naam, Date Aur Venue Customize ✦&nbsp; WhatsApp Par Direct Order ✦&nbsp; Mobile Friendly Link ✦&nbsp; 3D Envelope Aur Scratch Card ✦&nbsp; </span><span>Pehle Live Demo Dekhein ✦&nbsp; Naam, Date Aur Venue Customize ✦&nbsp; WhatsApp Par Direct Order ✦&nbsp; Mobile Friendly Link ✦&nbsp; 3D Envelope Aur Scratch Card ✦&nbsp; </span></div></div>
 
   <section class="section" id="templates">
-    <h2>10 Premium Designs — Har Ek Bilkul Alag</h2>
-    <p class="sub">Order se pehle har design ka <strong>Live Demo</strong> khol kar khud dekhein — envelope, music, scratch card aur RSVP, bilkul waisa jaisa aapke mehmaan dekhenge. Jo design pasand aaye, <strong>Buy Now</strong> dabayein aur seedha WhatsApp par baat karein. Koi guesswork nahi, jo demo mein hai wahi card milega — bas naam, date aur venue aapke honge.</p>
+    <h2>11 Premium Designs — Har Ek Bilkul Alag</h2>
+    <p class="sub">Har design ki discount price sirf <strong>Rs 1,950</strong> hai — original price har design ki alag hai. Order se pehle har design ka <strong>Live Demo</strong> khol kar khud dekhein — envelope, music, scratch card aur RSVP, bilkul waisa jaisa aapke mehmaan dekhenge. Jo design pasand aaye, <strong>Buy Now</strong> dabayein aur seedha WhatsApp par baat karein. Koi guesswork nahi, jo demo mein hai wahi card milega — bas naam, date aur venue aapke honge.</p>
     <div class="filters" id="filters" role="group" aria-label="Design filter"></div>
-    <p class="filter-count" id="filterCount">10 designs dikh rahe hain</p>
+    <p class="filter-count" id="filterCount">11 designs dikh rahe hain</p>
     <div class="grid" id="grid"></div>
   </section>
 
   <section class="section" id="features">
     <h2>Har Card Mein Premium Features Shamil</h2>
-    <p class="sub">Ye sirf ek tasveer wala card nahi hai. Jo design bhi chunein, ye tamam features usi price wale card mein shamil hain — aapke naam, date, time aur venue ke saath customize karke.</p>
+    <p class="sub">Ye sirf ek tasveer wala card nahi hai. Jo design bhi chunein, ye tamam features Rs 1,950 wale card mein shamil hain — aapke naam, date, time aur venue ke saath customize karke.</p>
     <div class="features">
       <div class="feature"><span class="fno">01</span><h3>3D Envelope Opening</h3><p>Sunehri mohar wala lifafa khulta hai, andar se invitation letter nikalta hai — bilkul asli card jaisa ehsaas.</p></div>
       <div class="feature"><span class="fno">02</span><h3>Scratch &amp; Reveal</h3><p>Gold foil scratch card — mehmaan ungli se scratch karke shaadi ki date reveal karte hain.</p></div>
@@ -536,7 +565,7 @@ footer a{color:var(--gold);font-weight:600;text-decoration:none;padding:6px 0}
     <h2>Order Ka Tareeqa — Simple Aur Clear</h2>
     <p class="sub">Teen clear steps. Pehle demo dekhein, phir WhatsApp par details confirm karein, phir apna tayyar card link paayein.</p>
     <div class="steps">
-      <div class="step"><span class="no">01</span><h3>Demo Dekh Kar Choose Karein</h3><p>10 designs ke live demo khol kar dekhein. Jo design dil ko lage, usi par Buy Now dabayein — design ka naam message mein khud aa jayega.</p></div>
+      <div class="step"><span class="no">01</span><h3>Demo Dekh Kar Choose Karein</h3><p>11 designs ke live demo khol kar dekhein. Jo design dil ko lage, usi par Buy Now dabayein — design ka naam message mein khud aa jayega.</p></div>
       <div class="step"><span class="no">02</span><h3>Details Confirm Karein</h3><p>WhatsApp par dulha–dulhan ke naam, events ki date, time aur venue bhej dein. Price aur tamam details wahin pehle confirm hongi.</p></div>
       <div class="step"><span class="no">03</span><h3>Apna Card Link Paayein</h3><p>Aapka animated invitation link tayyar karke bhej diya jayega. Wahi ek link tamam mehmaanon ko WhatsApp par forward kar dein.</p></div>
     </div>
@@ -550,18 +579,18 @@ footer a{color:var(--gold);font-weight:600;text-decoration:none;padding:6px 0}
       <details><summary>Mehmaan card kaise dekhenge?</summary><p>Aapko ek link milega. Woh link WhatsApp par kisi ko bhi bhej dein — mehmaan mobile par kholenge to animated invitation chal jayega, koi app download nahi karna.</p></details>
       <details><summary>Kya Mehndi, Barat aur Walima teeno ki details aa sakti hain?</summary><p>Jee haan, har design mein teeno events ki date, time aur venue alag alag dikhai ja sakti hai, saath mein live countdown bhi hota hai.</p></details>
       <details><summary>Scratch card, music aur map bhi milega?</summary><p>Jee haan — har design mein 3D envelope opening, gold scratch &amp; reveal card, background music, live countdown, Google Maps directions, calendar button aur WhatsApp RSVP shamil hai. Live demo mein sab kuch khud try karke dekhein.</p></details>
-      <details><summary>Order aur payment kaise hoga?</summary><p>Buy Now dabate hi aap seedha hamare WhatsApp par aa jayenge. Wahan design confirm karein, details bhejein — price aur payment ki maloomat wahin mil jayegi.</p></details>
+      <details><summary>Order aur payment kaise hoga?</summary><p>Buy Now dabate hi aap seedha hamare WhatsApp par aa jayenge. Wahan design confirm karein, details bhejein — har template ki discount price Rs 1,950 hai, payment ki maloomat wahin mil jayegi.</p></details>
     </div>
   </section>
 
   <div class="closing">
     <h2>Apni Shaadi Ke Liye Premium Card Banwayein</h2>
-    <p>Pehle live demo dekhein, phir WhatsApp par design aur details confirm karein. Aapke naam aur date ke saath tayyar card link aapko bhej diya jayega.</p>
+    <p>Sab templates par discount — har design sirf Rs 1,950. Pehle live demo dekhein, phir WhatsApp par design aur details confirm karein. Aapke naam aur date ke saath tayyar card link aapko bhej diya jayega.</p>
     <a class="btn btn-wa" id="closingWa" href="#" target="_blank" rel="noopener">WhatsApp Par Baat Karein</a>
   </div>
 
   <footer>
-    <span>Digital Invitation Cards — 10 premium animated designs</span>
+    <span>Digital Invitation Cards — 11 premium animated designs · har design Rs 1,950</span>
     <a id="footWa" href="#" target="_blank" rel="noopener">WhatsApp: +92 310 2181789</a>
   </footer>
 </div>
@@ -571,11 +600,17 @@ footer a{color:var(--gold);font-weight:600;text-decoration:none;padding:6px 0}
   Order Karein
 </a>
 
+<div class="buy-popup" id="buyPopup" aria-live="off">
+  <div class="bp-avatar" id="bpAvatar">H</div>
+  <div><div class="bp-text" id="bpText"></div><div class="bp-sub" id="bpSub"></div></div>
+  <button class="bp-close" type="button" id="bpClose" aria-label="Popup band karein">✕</button>
+</div>
+
 <div class="demo" id="demo" role="dialog" aria-modal="true" aria-label="Invitation live demo"></div>
 <script>
 var WA_NUMBER = "923102181789";
 function waLink(msg){ return "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(msg); }
-var generalMsg = "Assalam-o-Alaikum! Mujhe digital invitation card banwana hai. Designs aur price ki details bata dein.";
+var generalMsg = "Assalam-o-Alaikum! Mujhe digital invitation card banwana hai. Sab templates par discount price Rs 1,950 hai, details bata dein.";
 ["topWa","heroWa","closingWa","footWa","floatWa"].forEach(function(id){
   document.getElementById(id).href = waLink(generalMsg);
 });
@@ -595,6 +630,15 @@ var SUNBURST = '<svg class="sunburst" width="120" height="46" viewBox="0 0 120 4
   + '<circle cx="60" cy="44" r="5" fill="#d4af37"/></svg>';
 
 var TEMPLATES = [
+ { id:11, pv:1, name:"Royal Emerald & Gold", badge:"Original", cats:["Luxury","Traditional","Dark"], tags:["Template #1 · Pehla Original","Emerald & Gold"],
+   feats:["Pehla original signature design","Envelope + scratch card + countdown"],
+   groom:"Ahmed Khan", bride:"Ayesha Fatima", kicker:"The Wedding Of", dateLabel:"13 · 02 · 2027", dateISO:"2027-02-13T19:00:00",
+   venue:"The Crystal Marquee", city:"Main Boulevard, Gulberg III, Lahore", bismillah:true,
+   invite:"Allah ke fazal se hum apni shaadi ki khushi mein aapko shirkat ki dawat dete hain.",
+   events:[["Mehndi","Fri, 12 Feb 2027","7:00 PM"],["Barat","Sat, 13 Feb 2027","7:00 PM"],["Walima","Sun, 14 Feb 2027","8:00 PM"]],
+   bg:"radial-gradient(120% 80% at 50% 0%,#0d5c44 0%,#06392c 55%,#03231a 100%)", ink:"#ecd9a8", accent:"#d4af37",
+   sealBg:"linear-gradient(145deg,#d4af37,#9a741f)", sealInk:"#2a1e04", btnBg:"linear-gradient(135deg,#d4af37,#a87c24)", btnInk:"#fff",
+   namesFont:"'Great Vibes',cursive", namesSize:"3.1rem", particle:"petal", pColors:["#d4af37","#f4e3b2","#b8862f"] },
  { id:1, name:"Royal Emerald", badge:"Best Seller", cats:["Luxury","Dark"], tags:["Emerald & Gold","Royal Arch"],
    feats:["Envelope opening animation","Gold petals girte hain","Scratch card + countdown"],
    groom:"Ahmed Khan", bride:"Ayesha Fatima", kicker:"The Wedding Of", dateLabel:"13 · 02 · 2027", dateISO:"2027-02-13T19:00:00",
@@ -687,8 +731,13 @@ var TEMPLATES = [
    namesFont:"'Marcellus',serif", namesSize:"2.7rem", particle:"leaf", pColors:["#7d9b68","#a8bf97","#58744a"] }
 ];
 
+var SALE_PRICE = 1950;
+var ORIGINAL_PRICES = {11:4400, 1:4250, 2:4100, 3:3500, 4:4350, 5:3650, 6:3750, 7:3550, 8:4450, 9:3600, 10:3850};
+TEMPLATES.forEach(function(t, i){ t.no = i + 1; t.original = ORIGINAL_PRICES[t.id]; t.price = SALE_PRICE; });
+function rs(n){ return "Rs " + n.toLocaleString("en-US"); }
+
 function initials(t){ return t.groom.charAt(0) + " · " + t.bride.charAt(0); }
-function buyMsg(t){ return "Assalam-o-Alaikum! Mujhe '" + t.name + "' (Design " + t.id + ") invitation template buy karna hai. Price aur details bata dein."; }
+function buyMsg(t){ return "Assalam-o-Alaikum! Mujhe '" + t.name + "' (Design " + t.no + ") invitation template discount price " + rs(t.price) + " (original " + rs(t.original) + ") mein buy karna hai. Details bata dein."; }
 
 function ornament(id){
   switch(id){
@@ -706,16 +755,17 @@ function ornament(id){
   }
 }
 function previewInner(t){
+  var pv = t.pv || t.id;
   var names;
-  if(t.id === 5){
+  if(pv === 5){
     names = t.groom.split(" ")[0] + '<br><span class="pv-amp">&amp;</span> ' + t.bride.split(" ")[0];
-  } else if(t.id === 8){
+  } else if(pv === 8){
     names = t.groom.split(" ")[0] + '<br><span class="pv-amp">&amp;</span><br>' + t.bride.split(" ")[0];
   } else {
     names = t.groom.split(" ")[0] + ' <span class="pv-amp">&amp;</span> ' + t.bride.split(" ")[0];
   }
-  var bis = (t.id === 4 || t.id === 10) ? '<div class="bismillah">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْم</div>' : "";
-  return ornament(t.id)
+  var bis = (pv === 4 || pv === 10) ? '<div class="bismillah">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْم</div>' : "";
+  return ornament(pv)
     + '<div class="pv-inner">' + bis
     + '<div class="pv-kicker">' + t.kicker + '</div>'
     + '<div class="pv-names">' + names + '</div>'
@@ -727,16 +777,17 @@ function previewInner(t){
 
 /* render cards */
 var grid = document.getElementById("grid");
-grid.innerHTML = TEMPLATES.map(function(t){
+grid.innerHTML = TEMPLATES.map(function(t, idx){
   return '<article class="card" data-cats="' + t.cats.join(" ") + '">'
-    + '<div class="preview pv-' + t.id + '">'
-    + '<span class="pv-num">DESIGN ' + (t.id < 10 ? "0" + t.id : t.id) + '</span>'
+    + '<div class="preview pv-' + (t.pv || t.id) + '">'
+    + '<span class="pv-num">DESIGN ' + (idx + 1 < 10 ? "0" + (idx + 1) : idx + 1) + '</span>'
     + (t.badge ? '<span class="pv-badge">' + t.badge + '</span>' : "")
     + previewInner(t)
     + '</div>'
     + '<div class="card-body"><h3>' + t.name + '</h3>'
     + '<div class="tags">' + t.tags.map(function(x){ return '<span class="tag">' + x + '</span>'; }).join("") + '</div>'
     + '<ul class="feats">' + t.feats.slice(0,2).concat(["3D envelope + scratch reveal","Music, map aur WhatsApp RSVP"]).map(function(x){ return '<li>' + x + '</li>'; }).join("") + '</ul>'
+    + '<div class="price-row"><span class="price-now">' + rs(t.price) + '</span><s class="price-was">' + rs(t.original) + '</s><span class="price-off">' + Math.round((1 - t.price / t.original) * 100) + '% OFF</span><span class="price-note">Limited time discount — original ' + rs(t.original) + ', ab sirf ' + rs(t.price) + '</span></div>'
     + '<div class="card-actions">'
     + '<button class="act act-demo" type="button" data-demo="' + t.id + '">▶ Live Demo</button>'
     + '<a class="act act-buy" href="' + waLink(buyMsg(t)) + '" target="_blank" rel="noopener">Buy Now</a>'
@@ -825,7 +876,7 @@ function startMusic(t){
     stopMusicNotes();
     musicOn = true;
     var bases = {1:261.63,2:220,3:293.66,4:246.94,5:329.63,6:277.18,7:349.23,8:233.08,9:311.13,10:261.63};
-    var base = bases[t.id] || 261.63;
+    var base = bases[t.pv || t.id] || 261.63;
     var scale = [1, 1.125, 1.25, 1.5, 1.667, 2, 1.667, 1.5, 1.25, 1.125];
     noteIdx = 0;
     var step = function(){
@@ -879,7 +930,7 @@ function mapsLink(t){
 
 var demoObserver = null;
 function openDemo(t){
-  var light = [3,5,6,9,10].indexOf(t.id) !== -1;
+  var light = [3,5,6,9,10].indexOf(t.pv || t.id) !== -1;
   var panelBg = light ? "rgba(255,255,255,.55)" : "rgba(255,255,255,.12)";
   var panelBorder = light ? "rgba(0,0,0,.12)" : "rgba(255,255,255,.28)";
   var envColors = {1:"#0a4a38",2:"#16295e",3:"#dfa7b4",4:"#57101f",5:"#ddd2ba",6:"#a583d6",7:"#0b7a6b",8:"#1b1b20",9:"#e8894f",10:"#7d9b68"};
@@ -906,7 +957,7 @@ function openDemo(t){
     + '<div class="d-kicker">' + t.kicker + '</div>'
     + '<div class="d-names" style="font-family:' + t.namesFont + ';font-size:' + t.namesSize + '">' + namesHtml + '</div>'
     + '<div class="d-date">' + t.dateLabel + '</div>'
-    + '<div class="env-wrap" id="envWrap" style="--env:' + envColors[t.id] + '">'
+    + '<div class="env-wrap" id="envWrap" style="--env:' + envColors[t.pv || t.id] + '">'
     + '<div class="env-letter"><div class="el-kicker">You Are Invited</div>'
     + '<div class="el-names" style="font-family:' + t.namesFont + '">' + shortNames + '</div>'
     + '<div class="el-date">' + t.dateLabel + '</div></div>'
@@ -969,7 +1020,7 @@ function openDemo(t){
     + '</div>'
     + '<div class="demo-buybar">'
     + '<button class="act act-demo" type="button" id="demoBack">← Designs</button>'
-    + '<a class="act act-buy" href="' + waLink(buyMsg(t)) + '" target="_blank" rel="noopener">Buy This Design — WhatsApp</a>'
+    + '<a class="act act-buy" href="' + waLink(buyMsg(t)) + '" target="_blank" rel="noopener">Buy This Design — ' + rs(t.price) + '</a>'
     + '</div>';
 
   demo.classList.add("open");
@@ -1238,6 +1289,54 @@ if(window.matchMedia("(hover:hover) and (pointer:fine)").matches){
   window.addEventListener("scroll", function(){
     if(bar) bar.classList.toggle("scrolled", window.scrollY > 24);
   }, { passive: true });
+})();
+
+/* ---------- purchase popup: har 1 second naya naam, repeat nahi ---------- */
+(function(){
+  var popup = document.getElementById("buyPopup");
+  if(!popup) return;
+  var NAMES = ["Hassan","Ahmed","Ali","Usman","Bilal","Hamza","Daniyal","Arslan","Shahzaib","Ibrahim","Abdullah","Zain","Omar","Khalid","Tariq","Imran","Kamran","Salman","Adnan","Faisal","Naveed","Rashid","Asif","Yasir","Waqas","Haris","Talha","Huzaifa","Saad","Fahad","Adeel","Noman","Rizwan","Junaid","Awais","Shayan","Rayyan","Ayan","Fatima","Ayesha","Maryam","Zainab","Hira","Iqra","Mahnoor","Anaya","Nimra","Khadija","Amna","Noor","Laiba","Aleena","Dua","Hafsa","Saba","Rida","Eman","Areeba","Maham","Zara","Alisha","Kinza","Fiza","Momina","Tehreem","Shiza","Aiman","Rabia","Sidra","Bushra","Asma","Nadia","Samina","Farah","Hina","Sana","Mehwish"];
+  NAMES = NAMES.filter(function(n, i){ return NAMES.indexOf(n) === i; });
+  function shuffled(arr){
+    var a = arr.slice();
+    for(var i = a.length - 1; i > 0; i--){
+      var j = Math.floor(Math.random() * (i + 1));
+      var tmp = a[i]; a[i] = a[j]; a[j] = tmp;
+    }
+    return a;
+  }
+  var nameQueue = ["Hassan"].concat(shuffled(NAMES.slice(1)));
+  var tplQueue = shuffled(TEMPLATES);
+  var ni = 0, ti = 0, lastName = "";
+  var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  function showPopup(){
+    if(ni >= nameQueue.length){
+      nameQueue = shuffled(NAMES);
+      if(nameQueue[0] === lastName) nameQueue.push(nameQueue.shift());
+      ni = 0;
+    }
+    if(ti >= tplQueue.length){ tplQueue = shuffled(TEMPLATES); ti = 0; }
+    var name = nameQueue[ni++];
+    var t = tplQueue[ti++];
+    lastName = name;
+    document.getElementById("bpAvatar").textContent = name.charAt(0);
+    document.getElementById("bpText").innerHTML = "<b>" + name + "</b> ne <b>" + t.name.replace(/&/g, "&amp;") + "</b> template buy kar liya";
+    document.getElementById("bpSub").innerHTML = "Discount price <b>" + rs(t.price) + "</b> · Design " + (t.no < 10 ? "0" + t.no : t.no) + " · abhi abhi";
+    popup.classList.add("show");
+    if(!reduced && popup.animate){
+      popup.animate(
+        [{ transform: "translateY(14px) scale(.97)", opacity: .4 }, { transform: "translateY(0) scale(1)", opacity: 1 }],
+        { duration: 380, easing: "cubic-bezier(.2,.8,.2,1)" }
+      );
+    }
+  }
+  var startTimer = setTimeout(showPopup, 700);
+  var popupTimer = setInterval(showPopup, 1000);
+  document.getElementById("bpClose").addEventListener("click", function(){
+    clearTimeout(startTimer);
+    clearInterval(popupTimer);
+    popup.classList.remove("show");
+  });
 })();
 document.addEventListener("keydown", function(e){
   if(e.key === "Escape" && demo.classList.contains("open")) closeDemo();
