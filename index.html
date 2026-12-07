@@ -1,0 +1,683 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Invitation Templates — 10 Premium Digital Designs</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Great+Vibes&family=Dancing+Script:wght@600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Amiri:wght@400;700&family=Josefin+Sans:wght@300;400;500;600&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#faf6ef; --surface:#ffffff; --ink:#211a13; --muted:#6f6255;
+  --line:#e7dccb; --gold:#b8862f; --gold-2:#d4af37; --deep:#123c30;
+  --wa:#1faa55; --wa-dark:#128c4a; --shadow:0 18px 44px rgba(60,42,18,.14);
+  --radius:20px;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#14110d; --surface:#201b15; --ink:#f3ead9; --muted:#b8a98f; --line:#3a3226; --shadow:0 18px 44px rgba(0,0,0,.5); }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Poppins,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+button{font-family:inherit;cursor:pointer}
+.wrap{max-width:1180px;margin:0 auto;padding:0 18px}
+
+/* ---------- top strip ---------- */
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 0 4px}
+.topbar .brand{font-family:Cinzel,serif;font-weight:700;letter-spacing:.14em;font-size:.82rem;text-transform:uppercase}
+.topbar .brand span{color:var(--gold)}
+.wa-pill{display:inline-flex;align-items:center;gap:8px;background:var(--wa);color:#fff;text-decoration:none;font-weight:600;font-size:.85rem;padding:10px 16px;border-radius:999px;min-height:44px;box-shadow:0 8px 20px rgba(31,170,85,.35)}
+.wa-pill:active{transform:scale(.97)}
+
+/* ---------- hero ---------- */
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:28px;align-items:center;padding:34px 0 44px}
+.hero h1{font-family:"Playfair Display",serif;font-size:clamp(2.1rem,6vw,3.6rem);line-height:1.08;margin:0 0 14px;font-weight:700}
+.hero h1 em{font-family:"Great Vibes",cursive;font-style:normal;font-weight:400;color:var(--gold);font-size:1.18em}
+.hero p{color:var(--muted);font-size:1.02rem;line-height:1.65;margin:0 0 22px;max-width:34rem}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:none;text-decoration:none;font-weight:600;font-size:.95rem;padding:14px 24px;border-radius:999px;min-height:52px;transition:transform .15s ease, box-shadow .15s ease}
+.btn:active{transform:scale(.97)}
+.btn-gold{background:linear-gradient(135deg,#d4af37,#a87c24);color:#fff;box-shadow:0 12px 26px rgba(184,134,47,.4)}
+.btn-wa{background:var(--wa);color:#fff;box-shadow:0 12px 26px rgba(31,170,85,.35)}
+.btn-ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+.hero-points{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:24px;color:var(--muted);font-size:.86rem}
+.hero-points span{display:inline-flex;align-items:center;gap:7px}
+.hero-points i{width:7px;height:7px;border-radius:50%;background:var(--gold-2);display:inline-block}
+
+/* fanned mini cards in hero */
+.fan{position:relative;height:400px}
+.fan .mini{position:absolute;width:210px;height:300px;border-radius:16px;box-shadow:var(--shadow);padding:22px 16px;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px}
+.fan .m1{left:2%;top:44px;transform:rotate(-9deg);background:linear-gradient(165deg,#0a4a38,#04231b);color:#e9d9ae;border:1px solid #c9a24b;z-index:1}
+.fan .m2{left:50%;top:0;transform:translateX(-50%) rotate(2deg);background:linear-gradient(170deg,#fdf3ef,#f6ddd6);color:#8a4b57;border:1px solid #e3b7ae;z-index:3}
+.fan .m3{right:2%;top:52px;transform:rotate(10deg);background:#0c0c0e;color:#d4af37;border:1px solid #8a6d2f;z-index:2}
+.fan .mini .mono{font-family:Cinzel,serif;font-size:.72rem;letter-spacing:.3em;text-transform:uppercase;opacity:.85}
+.fan .mini .names{font-family:"Great Vibes",cursive;font-size:1.85rem;line-height:1.15}
+.fan .mini .date{font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;opacity:.85}
+.fan .mini .rule{width:44px;height:1px;background:currentColor;opacity:.6;margin:6px 0}
+
+/* ---------- section heads ---------- */
+.section{padding:26px 0 10px}
+.section h2{font-family:"Playfair Display",serif;font-size:clamp(1.6rem,4.5vw,2.3rem);margin:0 0 8px}
+.section .sub{color:var(--muted);margin:0 0 20px;line-height:1.6;max-width:40rem}
+
+/* ---------- filters ---------- */
+.filters{display:flex;flex-wrap:wrap;gap:9px;margin:6px 0 26px}
+.chip{border:1.5px solid var(--line);background:var(--surface);color:var(--ink);font-weight:500;font-size:.87rem;padding:10px 18px;border-radius:999px;min-height:44px}
+.chip.active{background:var(--deep);color:#f0e2bd;border-color:var(--deep)}
+@media (prefers-color-scheme: dark){ .chip.active{background:#d4af37;color:#241a05;border-color:#d4af37} }
+
+/* ---------- template grid ---------- */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;padding-bottom:14px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:0 10px 30px rgba(60,42,18,.08);display:flex;flex-direction:column}
+.card.hidden{display:none}
+.preview{position:relative;height:330px;overflow:hidden;display:flex;align-items:center;justify-content:center;text-align:center;padding:26px 20px}
+.pv-inner{position:relative;z-index:3;display:flex;flex-direction:column;align-items:center;gap:5px;width:100%}
+.pv-kicker{font-size:.62rem;letter-spacing:.34em;text-transform:uppercase;opacity:.85}
+.pv-names{line-height:1.12}
+.pv-amp{font-size:.95em}
+.pv-rule{width:52px;height:1px;background:currentColor;opacity:.55;margin:8px auto}
+.pv-date{font-size:.7rem;letter-spacing:.26em;text-transform:uppercase;opacity:.9}
+.pv-venue{font-size:.74rem;opacity:.8}
+.pv-num{position:absolute;top:14px;left:16px;z-index:5;font-family:Cinzel,serif;font-size:.78rem;font-weight:700;letter-spacing:.18em;padding:5px 11px;border-radius:999px;background:rgba(0,0,0,.32);color:#fff;backdrop-filter:blur(3px)}
+.pv-badge{position:absolute;top:14px;right:14px;z-index:5;font-size:.66rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:6px 11px;border-radius:999px;background:var(--gold-2);color:#2a1e04}
+.card-body{padding:18px 18px 20px;display:flex;flex-direction:column;gap:10px;flex:1}
+.card-body h3{margin:0;font-family:"Playfair Display",serif;font-size:1.28rem}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font-size:.68rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:4px 10px;border-radius:999px;background:var(--bg);border:1px solid var(--line);color:var(--muted)}
+.feats{list-style:none;margin:2px 0 4px;padding:0;display:grid;gap:5px;color:var(--muted);font-size:.86rem}
+.feats li{display:flex;gap:8px;align-items:flex-start}
+.feats li::before{content:"✦";color:var(--gold);font-size:.72rem;margin-top:2px}
+.card-actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:auto;padding-top:8px}
+.act{display:inline-flex;align-items:center;justify-content:center;gap:7px;font-weight:600;font-size:.9rem;padding:13px 10px;border-radius:13px;min-height:50px;text-decoration:none;border:none;transition:transform .15s ease}
+.act:active{transform:scale(.97)}
+.act-demo{background:var(--deep);color:#f0e2bd}
+@media (prefers-color-scheme: dark){ .act-demo{background:#efe3c2;color:#241a05} }
+.act-buy{background:var(--wa);color:#fff}
+
+/* ---------- the 10 preview themes (each fully distinct) ---------- */
+/* 1 Royal Emerald */
+.pv-1{background:radial-gradient(120% 90% at 50% 0%,#0d5c44 0%,#06392c 55%,#03231a 100%);color:#ecd9a8}
+.pv-1 .arch{position:absolute;inset:16px 34px;border:1.5px solid rgba(212,175,55,.75);border-radius:150px 150px 10px 10px;z-index:1}
+.pv-1 .arch::after{content:"";position:absolute;inset:7px;border:1px solid rgba(212,175,55,.4);border-radius:140px 140px 8px 8px}
+.pv-1 .pv-names{font-family:"Great Vibes",cursive;font-size:2.35rem;color:#f4e3b2}
+.pv-1 .pv-kicker{font-family:Cinzel,serif}
+/* 2 Midnight Sapphire */
+.pv-2{background:linear-gradient(180deg,#050d24,#0a1c44 60%,#12295e);color:#dbe6ff}
+.pv-2 .stars{position:absolute;inset:0;z-index:1;background-image:radial-gradient(1.6px 1.6px at 12% 18%,#fff 50%,transparent 51%),radial-gradient(1.2px 1.2px at 82% 12%,#cfe0ff 50%,transparent 51%),radial-gradient(1.8px 1.8px at 68% 30%,#fff 50%,transparent 51%),radial-gradient(1.1px 1.1px at 28% 42%,#fff 50%,transparent 51%),radial-gradient(1.5px 1.5px at 90% 52%,#ffe9b0 50%,transparent 51%),radial-gradient(1.2px 1.2px at 8% 66%,#fff 50%,transparent 51%),radial-gradient(1.7px 1.7px at 45% 10%,#fff 50%,transparent 51%),radial-gradient(1.1px 1.1px at 58% 74%,#cfe0ff 50%,transparent 51%),radial-gradient(1.4px 1.4px at 20% 84%,#fff 50%,transparent 51%),radial-gradient(1.2px 1.2px at 78% 88%,#fff 50%,transparent 51%)}
+.pv-2 .moon{position:absolute;top:34px;right:44px;width:40px;height:40px;border-radius:50%;box-shadow:11px 5px 0 0 #f3d98b;transform:rotate(-24deg);z-index:2}
+.pv-2 .pv-names{font-family:"Cormorant Garamond",serif;font-weight:600;font-size:2.15rem;letter-spacing:.02em}
+.pv-2 .pv-kicker{font-family:Josefin Sans,sans-serif}
+/* 3 Blush Rose */
+.pv-3{background:linear-gradient(165deg,#fdf4f1,#f9e2dc 55%,#f3cfc6);color:#8a4b57}
+.pv-3 .floral{position:absolute;width:150px;height:150px;z-index:1;opacity:.9}
+.pv-3 .floral.tl{top:-38px;left:-38px}.pv-3 .floral.br{bottom:-38px;right:-38px;transform:rotate(180deg)}
+.pv-3 .pv-names{font-family:"Dancing Script",cursive;font-weight:700;font-size:2.5rem;color:#a3566a}
+.pv-3 .pv-kicker{font-family:Josefin Sans,sans-serif;color:#b98a92}
+/* 4 Maroon Velvet */
+.pv-4{background:radial-gradient(110% 90% at 50% 40%,#6d1424,#470c18 70%,#320711);color:#f0d9a8}
+.pv-4 .frame{position:absolute;inset:14px;border:2px solid rgba(212,175,55,.8);z-index:1}
+.pv-4 .frame::before{content:"";position:absolute;inset:6px;border:1px solid rgba(212,175,55,.45)}
+.pv-4 .frame::after{content:"◆ ◆ ◆";position:absolute;top:-9px;left:50%;transform:translateX(-50%);background:#57101f;padding:0 12px;font-size:.6rem;letter-spacing:.4em;color:#d4af37}
+.pv-4 .bismillah{font-family:Amiri,serif;font-size:1.35rem;color:#f4e3b2}
+.pv-4 .pv-names{font-family:"Playfair Display",serif;font-weight:700;font-size:1.95rem}
+.pv-4 .pv-kicker{font-family:Cinzel,serif}
+/* 5 Ivory Minimal */
+.pv-5{background:#fbfaf7;color:#1c1c1c;justify-content:flex-start;text-align:left;padding:34px 30px}
+.pv-5 .pv-inner{align-items:flex-start}
+.pv-5 .pv-names{font-family:Josefin Sans,sans-serif;font-weight:300;font-size:2.3rem;letter-spacing:.06em;text-transform:uppercase;line-height:1.25}
+.pv-5 .pv-amp{font-family:"Great Vibes",cursive;text-transform:none;color:#b8862f;font-size:1.5rem}
+.pv-5 .pv-rule{margin:12px 0;width:64px;background:#1c1c1c;opacity:1}
+.pv-5 .pv-kicker{font-family:Josefin Sans,sans-serif;color:#9a958c}
+.pv-5 .pv-date{font-family:Josefin Sans,sans-serif}
+.pv-5 .big-amp{position:absolute;right:6px;bottom:-46px;font-family:"Great Vibes",cursive;font-size:11rem;color:#f0ead9;z-index:1;line-height:1}
+/* 6 Lavender Dream */
+.pv-6{background:linear-gradient(170deg,#efe9fb,#ddd0f5 55%,#c9b6ee);color:#4c3676}
+.pv-6 .blob{position:absolute;border-radius:50%;filter:blur(2px);z-index:1}
+.pv-6 .b1{width:190px;height:190px;background:rgba(255,255,255,.45);top:-70px;right:-50px}
+.pv-6 .b2{width:150px;height:150px;background:rgba(150,120,220,.35);bottom:-60px;left:-40px}
+.pv-6 .ring{position:absolute;width:215px;height:215px;border:1.5px solid rgba(107,79,161,.55);border-radius:50%;z-index:1}
+.pv-6 .ring::after{content:"";position:absolute;inset:9px;border:1px dashed rgba(107,79,161,.4);border-radius:50%}
+.pv-6 .pv-names{font-family:"Great Vibes",cursive;font-size:2.3rem;color:#5b4390}
+.pv-6 .pv-kicker{font-family:Josefin Sans,sans-serif}
+/* 7 Mehndi Dhamaka */
+.pv-7{background:linear-gradient(180deg,#0b7a6b,#075e52 70%);color:#fff7dd}
+.pv-7 .bunting{position:absolute;top:0;left:0;right:0;height:64px;z-index:2}
+.pv-7 .pv-inner{margin-top:44px}
+.pv-7 .pv-names{font-family:"Dancing Script",cursive;font-weight:700;font-size:2.6rem;color:#ffd94d;text-shadow:0 3px 0 rgba(0,0,0,.18)}
+.pv-7 .pv-kicker{font-family:Poppins,sans-serif;font-weight:600;color:#ffb84d}
+.pv-7 .dots{position:absolute;bottom:16px;left:0;right:0;display:flex;justify-content:center;gap:9px;z-index:2}
+.pv-7 .dots i{width:9px;height:9px;border-radius:50%}
+/* 8 Noir Deco */
+.pv-8{background:#0b0b0d;color:#d4af37}
+.pv-8 .deco{position:absolute;inset:15px;border:1.5px solid #a8853a;z-index:1}
+.pv-8 .deco::before,.pv-8 .deco::after{content:"";position:absolute;width:34px;height:34px;border-color:#d4af37;border-style:solid}
+.pv-8 .deco::before{top:-2px;left:-2px;border-width:3px 0 0 3px}
+.pv-8 .deco::after{bottom:-2px;right:-2px;border-width:0 3px 3px 0}
+.pv-8 .sunburst{position:absolute;top:30px;left:50%;transform:translateX(-50%);z-index:1}
+.pv-8 .pv-inner{margin-top:52px}
+.pv-8 .pv-names{font-family:Cinzel,serif;font-weight:700;font-size:1.72rem;letter-spacing:.1em;text-transform:uppercase}
+.pv-8 .pv-amp{font-family:"Great Vibes",cursive;text-transform:none;letter-spacing:0;font-size:1.6rem}
+.pv-8 .pv-kicker{font-family:Josefin Sans,sans-serif;color:#a8853a}
+/* 9 Peach Boho */
+.pv-9{background:linear-gradient(180deg,#fdeadd,#f9d3b8 60%,#f2bd97);color:#7c4326}
+.pv-9 .sun{position:absolute;bottom:-70px;left:50%;transform:translateX(-50%);width:300px;height:300px;border-radius:50%;background:radial-gradient(circle,#f6a96b,#ee8a4e);opacity:.55;z-index:1}
+.pv-9 .boho-arch{position:absolute;inset:22px 52px 0;border:2px solid rgba(160,90,50,.65);border-bottom:none;border-radius:160px 160px 0 0;z-index:1}
+.pv-9 .boho-arch::after{content:"";position:absolute;inset:9px;border:1px solid rgba(160,90,50,.4);border-bottom:none;border-radius:150px 150px 0 0}
+.pv-9 .pv-names{font-family:"Cormorant Garamond",serif;font-weight:600;font-size:2.3rem}
+.pv-9 .pv-kicker{font-family:Josefin Sans,sans-serif;color:#a05a32}
+/* 10 Sage Botanical */
+.pv-10{background:linear-gradient(170deg,#f2f5ec,#e2ebD6 60%,#d2dfc0);color:#3d5231}
+.pv-10 .leaf{position:absolute;width:120px;height:190px;z-index:1;opacity:.85}
+.pv-10 .leaf.l{left:-26px;bottom:-30px;transform:rotate(14deg)}
+.pv-10 .leaf.r{right:-26px;top:-30px;transform:rotate(194deg)}
+.pv-10 .bismillah{font-family:Amiri,serif;font-size:1.3rem;color:#58744a}
+.pv-10 .pv-names{font-family:"Playfair Display",serif;font-weight:600;font-size:2.05rem}
+.pv-10 .pv-kicker{font-family:Josefin Sans,sans-serif;color:#71855f}
+</style>
+</head>
+<body>
+<style>
+/* ---------- how to order ---------- */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding:8px 0 30px}
+.step{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:24px 22px}
+.step .no{font-family:Cinzel,serif;font-weight:700;font-size:1.5rem;color:var(--gold);display:block;margin-bottom:8px}
+.step h3{margin:0 0 7px;font-size:1.05rem}
+.step p{margin:0;color:var(--muted);font-size:.92rem;line-height:1.6}
+
+/* ---------- faq ---------- */
+.faq{padding-bottom:36px;display:grid;gap:12px;max-width:820px}
+.faq details{background:var(--surface);border:1px solid var(--line);border-radius:15px;padding:4px 20px}
+.faq summary{font-weight:600;cursor:pointer;padding:15px 0;min-height:44px;display:flex;align-items:center}
+.faq details p{margin:0 0 16px;color:var(--muted);line-height:1.65;font-size:.94rem}
+
+/* ---------- closing CTA + footer ---------- */
+.closing{background:linear-gradient(150deg,#0d4a38,#04231b);color:#f0e2bd;border-radius:26px;padding:44px 28px;text-align:center;margin:16px 0 40px}
+.closing h2{font-family:"Playfair Display",serif;font-size:clamp(1.7rem,5vw,2.5rem);margin:0 0 10px;color:#f7ead0}
+.closing p{color:#cdbd94;margin:0 auto 24px;max-width:32rem;line-height:1.65}
+footer{border-top:1px solid var(--line);padding:24px 0 110px;color:var(--muted);font-size:.88rem;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+footer a{color:var(--gold);font-weight:600;text-decoration:none;padding:6px 0}
+
+/* floating whatsapp */
+.float-wa{position:fixed;right:16px;bottom:16px;z-index:60;display:inline-flex;align-items:center;gap:9px;background:var(--wa);color:#fff;text-decoration:none;font-weight:700;font-size:.92rem;padding:15px 20px;border-radius:999px;box-shadow:0 14px 32px rgba(18,140,74,.45);min-height:54px}
+.float-wa:active{transform:scale(.96)}
+
+/* ---------- live demo overlay ---------- */
+.demo{position:fixed;inset:0;z-index:100;display:none;overflow-y:auto;-webkit-overflow-scrolling:touch}
+.demo.open{display:block}
+.demo-close{position:fixed;top:14px;right:14px;z-index:130;width:48px;height:48px;border-radius:50%;border:none;background:rgba(10,10,10,.55);color:#fff;font-size:1.25rem;line-height:1;backdrop-filter:blur(4px)}
+.demo-buybar{position:fixed;left:0;right:0;bottom:0;z-index:125;display:none;gap:10px;padding:12px 14px calc(12px + env(safe-area-inset-bottom));background:rgba(12,10,8,.72);backdrop-filter:blur(10px)}
+.demo.open .demo-buybar{display:grid;grid-template-columns:1fr 1.2fr}
+.demo-buybar .act{min-height:54px;font-size:.95rem}
+.demo-buybar .act-demo{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.35)}
+
+/* demo cover */
+.d-cover{min-height:100dvh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:70px 26px 120px;position:relative;overflow:hidden;transition:opacity .6s ease, transform .6s ease}
+.d-cover.gone{opacity:0;transform:translateY(-40px);pointer-events:none;position:absolute;inset:0}
+.d-seal{width:92px;height:92px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:Cinzel,serif;font-weight:700;font-size:1.35rem;letter-spacing:.08em;margin-bottom:26px;box-shadow:0 14px 34px rgba(0,0,0,.3);border:2px solid rgba(255,255,255,.35)}
+.d-cover .d-kicker{font-size:.68rem;letter-spacing:.38em;text-transform:uppercase;opacity:.85;margin-bottom:14px}
+.d-cover .d-names{line-height:1.15;margin-bottom:12px}
+.d-cover .d-date{font-size:.8rem;letter-spacing:.3em;text-transform:uppercase;opacity:.9;margin-bottom:34px}
+.d-open{border:none;font-weight:700;font-size:1rem;padding:16px 38px;border-radius:999px;min-height:56px;box-shadow:0 14px 32px rgba(0,0,0,.3);animation:pulse 2.2s ease-in-out infinite}
+@keyframes pulse{0%,100%{box-shadow:0 14px 32px rgba(0,0,0,.3)}50%{box-shadow:0 14px 44px rgba(0,0,0,.5)}}
+.d-hint{margin-top:16px;font-size:.82rem;opacity:.8}
+
+/* demo invitation body */
+.d-body{display:none;position:relative}
+.d-body.show{display:block}
+.d-hero{min-height:92dvh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:80px 26px 60px;position:relative;overflow:hidden}
+.d-hero .d-kicker{font-size:.68rem;letter-spacing:.38em;text-transform:uppercase;opacity:.85;margin-bottom:16px}
+.d-hero .d-bismillah{font-family:Amiri,serif;font-size:1.6rem;margin-bottom:18px}
+.d-hero .d-names{line-height:1.14;margin-bottom:14px}
+.d-hero .d-invite{max-width:26rem;line-height:1.7;opacity:.88;font-size:.96rem;margin:0 0 22px}
+.d-hero .d-datebig{font-size:1rem;letter-spacing:.28em;text-transform:uppercase;font-weight:600}
+.d-rule{width:64px;height:1px;background:currentColor;opacity:.55;margin:20px auto}
+.d-count{display:flex;gap:10px;margin-top:30px;flex-wrap:wrap;justify-content:center}
+.d-count .cell{min-width:70px;padding:13px 8px;border-radius:14px;background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.3);backdrop-filter:blur(3px)}
+.d-count .num{font-size:1.55rem;font-weight:700;line-height:1.1;font-family:"Playfair Display",serif}
+.d-count .lab{font-size:.62rem;letter-spacing:.22em;text-transform:uppercase;opacity:.85}
+.d-section{padding:56px 22px;text-align:center}
+.d-section h3{font-family:"Playfair Display",serif;font-size:1.9rem;margin:0 0 8px}
+.d-section .d-sub{opacity:.8;margin:0 0 30px;line-height:1.6}
+.d-events{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:900px;margin:0 auto}
+.d-event{border-radius:18px;padding:26px 16px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28)}
+.d-event .ev-name{font-family:Cinzel,serif;font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:.92rem;margin-bottom:10px}
+.d-event .ev-day{font-size:1.02rem;font-weight:600}
+.d-event .ev-time{opacity:.85;font-size:.9rem;margin-top:4px;line-height:1.55}
+.d-venue{max-width:560px;margin:0 auto;border-radius:18px;padding:30px 22px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28)}
+.d-venue .v-name{font-family:"Playfair Display",serif;font-size:1.45rem;margin-bottom:6px}
+.d-venue .v-addr{opacity:.85;line-height:1.6}
+.d-final{padding:64px 26px 150px;text-align:center}
+.d-final .d-names{line-height:1.15;margin-bottom:12px}
+.d-final p{opacity:.85;line-height:1.7;max-width:26rem;margin:0 auto 26px}
+
+/* falling particles */
+.particle{position:absolute;top:-30px;z-index:2;pointer-events:none;animation:fall linear infinite}
+@keyframes fall{0%{transform:translateY(-30px) rotate(0deg);opacity:0}8%{opacity:1}100%{transform:translateY(105dvh) rotate(340deg);opacity:.15}}
+.twinkle{position:absolute;border-radius:50%;z-index:2;pointer-events:none;animation:tw 2.6s ease-in-out infinite}
+@keyframes tw{0%,100%{opacity:.15;transform:scale(.7)}50%{opacity:1;transform:scale(1.25)}}
+@media (prefers-reduced-motion: reduce){
+  .particle,.twinkle,.d-open{animation:none}
+  html{scroll-behavior:auto}
+}
+
+/* ---------- responsive ---------- */
+@media (max-width:960px){ .grid{grid-template-columns:repeat(2,1fr)} }
+@media (max-width:760px){
+  .hero{grid-template-columns:1fr;padding:22px 0 30px;gap:8px}
+  .fan{height:320px;margin-top:10px}
+  .fan .mini{width:168px;height:248px;padding:16px 12px}
+  .fan .mini .names{font-size:1.5rem}
+  .steps{grid-template-columns:1fr}
+  .d-events{grid-template-columns:1fr;max-width:380px}
+}
+@media (max-width:600px){
+  .grid{grid-template-columns:1fr}
+  .preview{height:310px}
+  .hero-ctas .btn{flex:1}
+  .float-wa{padding:14px 17px}
+}
+</style>
+
+<div class="wrap">
+  <div class="topbar">
+    <div class="brand">Digital <span>Invitation</span> Cards</div>
+    <a class="wa-pill" id="topWa" href="#" target="_blank" rel="noopener">WhatsApp Order</a>
+  </div>
+
+  <header class="hero">
+    <div>
+      <h1>10 Premium <em>Invitation</em> Designs, Har Style Ke Liye</h1>
+      <p>Har template ka design, rang aur theme bilkul alag hai — royal emerald se blush floral tak, mehndi dhamaka se black &amp; gold luxury tak. Live demo khol kar dekhein, pasand aaye to WhatsApp par order kar dein. Aapke naam, date aur venue ke saath card tayyar milega.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-gold" href="#templates">Designs Dekhein</a>
+        <a class="btn btn-wa" id="heroWa" href="#" target="_blank" rel="noopener">WhatsApp Par Order</a>
+      </div>
+      <div class="hero-points">
+        <span><i></i>Animated opening</span>
+        <span><i></i>Live countdown</span>
+        <span><i></i>Mobile friendly link</span>
+        <span><i></i>WhatsApp RSVP</span>
+      </div>
+    </div>
+    <div class="fan" aria-hidden="true">
+      <div class="mini m1"><div class="mono">The Wedding Of</div><div class="names">Ahmed &amp; Ayesha</div><div class="rule"></div><div class="date">13 · 02 · 2027</div></div>
+      <div class="mini m2"><div class="mono">Together Forever</div><div class="names">Ali &amp; Fatima</div><div class="rule"></div><div class="date">06 · 03 · 2027</div></div>
+      <div class="mini m3"><div class="mono">Save The Date</div><div class="names">Daniyal &amp; Anaya</div><div class="rule"></div><div class="date">27 · 03 · 2027</div></div>
+    </div>
+  </header>
+
+  <section class="section" id="templates">
+    <h2>Apna Design Chunein</h2>
+    <p class="sub">Har card par <strong>Live Demo</strong> dabayein — poora animated invitation khul jayega, bilkul waisa jaisa aapke mehmaan dekhenge. Pasand aane par <strong>Buy Now</strong> se seedha WhatsApp par order karein.</p>
+    <div class="filters" id="filters" role="group" aria-label="Design filter"></div>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <section class="section">
+    <h2>Order Karna Bohat Asaan Hai</h2>
+    <p class="sub">Teen simple steps — design chunein, details bhejein, apna card link hasil karein.</p>
+    <div class="steps">
+      <div class="step"><span class="no">01</span><h3>Design Choose Karein</h3><p>Upar 10 designs ke live demo dekhein aur jo dil ko lage, us par Buy Now dabayein.</p></div>
+      <div class="step"><span class="no">02</span><h3>Details WhatsApp Karein</h3><p>Dulha–dulhan ke naam, date, time aur venue WhatsApp par bhej dein. Koi khaas message ho to woh bhi.</p></div>
+      <div class="step"><span class="no">03</span><h3>Card Link Paayein</h3><p>Aapka animated invitation link tayyar karke bhej diya jayega — mehmaanon ko WhatsApp par forward kar dein.</p></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Aksar Poochhe Jaane Wale Sawaal</h2>
+    <p class="sub"></p>
+    <div class="faq">
+      <details><summary>Kya card mein mere naam aur date lag jayegi?</summary><p>Jee bilkul. Har design aapke naam, event ki date, time aur venue ke saath customize hota hai. Demo mein sample naam hain, aapke card mein aapki details hongi.</p></details>
+      <details><summary>Mehmaan card kaise dekhenge?</summary><p>Aapko ek link milega. Woh link WhatsApp par kisi ko bhi bhej dein — mehmaan mobile par kholenge to animated invitation chal jayega, koi app download nahi karna.</p></details>
+      <details><summary>Kya Mehndi, Barat aur Walima teeno ki details aa sakti hain?</summary><p>Jee haan, har design mein teeno events ki date, time aur venue alag alag dikhai ja sakti hai, saath mein live countdown bhi hota hai.</p></details>
+      <details><summary>Order aur payment kaise hoga?</summary><p>Buy Now dabate hi aap seedha hamare WhatsApp par aa jayenge. Wahan design confirm karein, details bhejein — price aur payment ki maloomat wahin mil jayegi.</p></details>
+    </div>
+  </section>
+
+  <div class="closing">
+    <h2>Apni Shaadi Ka Card Aaj Hi Banwayein</h2>
+    <p>Design pasand karein aur WhatsApp par message kar dein — baaki sab hum sambhal lenge.</p>
+    <a class="btn btn-wa" id="closingWa" href="#" target="_blank" rel="noopener">WhatsApp Par Baat Karein</a>
+  </div>
+
+  <footer>
+    <span>Digital Invitation Cards — 10 premium animated designs</span>
+    <a id="footWa" href="#" target="_blank" rel="noopener">WhatsApp: +92 310 2181789</a>
+  </footer>
+</div>
+
+<a class="float-wa" id="floatWa" href="#" target="_blank" rel="noopener" aria-label="WhatsApp par order karein">
+  <svg width="21" height="21" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3Z" stroke="#fff" stroke-width="2" stroke-linejoin="round"/><path d="M8.5 9.5c.5 2.5 3.5 5.5 6 6l1.5-1.5 2.5 1c-.3 1.6-1.4 2.5-3 2.5C10.5 17.5 6.5 13.5 6.5 8.5c0-1.6.9-2.7 2.5-3l1 2.5-1.5 1.5Z" fill="#fff"/></svg>
+  Order Karein
+</a>
+
+<div class="demo" id="demo" role="dialog" aria-modal="true" aria-label="Invitation live demo"></div>
+<script>
+var WA_NUMBER = "923102181789";
+function waLink(msg){ return "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(msg); }
+var generalMsg = "Assalam-o-Alaikum! Mujhe digital invitation card banwana hai. Designs aur price ki details bata dein.";
+["topWa","heroWa","closingWa","footWa","floatWa"].forEach(function(id){
+  document.getElementById(id).href = waLink(generalMsg);
+});
+
+var FLORAL = '<svg class="floral %CLS%" viewBox="0 0 150 150" aria-hidden="true">'
+  + '<g fill="#e8a7b4"><circle cx="34" cy="30" r="17"/><circle cx="58" cy="18" r="13"/><circle cx="20" cy="56" r="12"/><circle cx="52" cy="46" r="15"/></g>'
+  + '<g fill="#d97f96"><circle cx="36" cy="32" r="7"/><circle cx="58" cy="19" r="5"/><circle cx="52" cy="47" r="6"/></g>'
+  + '<g fill="#a8bf97"><ellipse cx="76" cy="34" rx="16" ry="7" transform="rotate(38 76 34)"/><ellipse cx="30" cy="82" rx="15" ry="7" transform="rotate(64 30 82)"/><ellipse cx="70" cy="66" rx="14" ry="6" transform="rotate(20 70 66)"/></g></svg>';
+var LEAF = '<svg class="leaf %CLS%" viewBox="0 0 120 190" aria-hidden="true">'
+  + '<path d="M60 186 C58 120 58 60 62 8" stroke="#58744a" stroke-width="3" fill="none"/>'
+  + '<g fill="#7d9b68"><ellipse cx="34" cy="150" rx="26" ry="11" transform="rotate(-38 34 150)"/><ellipse cx="88" cy="128" rx="26" ry="11" transform="rotate(38 88 128)"/><ellipse cx="32" cy="102" rx="24" ry="10" transform="rotate(-42 32 102)"/><ellipse cx="90" cy="80" rx="24" ry="10" transform="rotate(42 90 80)"/><ellipse cx="36" cy="56" rx="21" ry="9" transform="rotate(-46 36 56)"/><ellipse cx="88" cy="38" rx="20" ry="9" transform="rotate(46 88 38)"/></g></svg>';
+var BUNTING = '<svg class="bunting" viewBox="0 0 400 64" preserveAspectRatio="none" aria-hidden="true">'
+  + '<path d="M0 4 Q100 40 200 10 Q300 40 400 4" stroke="#ffd94d" stroke-width="2.5" fill="none"/>'
+  + '<g><path d="M18 12 L44 20 L28 46 Z" fill="#ff8a3d"/><path d="M58 20 L84 25 L70 52 Z" fill="#ffd94d"/><path d="M98 25 L124 27 L112 55 Z" fill="#ff5d8f"/><path d="M138 27 L164 26 L152 55 Z" fill="#4dd0c4"/><path d="M178 25 L204 22 L194 52 Z" fill="#ffd94d"/><path d="M218 22 L244 24 L234 53 Z" fill="#ff8a3d"/><path d="M258 25 L284 27 L272 55 Z" fill="#ff5d8f"/><path d="M298 26 L324 24 L312 53 Z" fill="#4dd0c4"/><path d="M338 22 L364 17 L354 46 Z" fill="#ffd94d"/></g></svg>';
+var SUNBURST = '<svg class="sunburst" width="120" height="46" viewBox="0 0 120 46" aria-hidden="true">'
+  + '<g stroke="#d4af37" stroke-width="2"><path d="M60 44 L60 6"/><path d="M60 44 L38 10"/><path d="M60 44 L82 10"/><path d="M60 44 L20 22"/><path d="M60 44 L100 22"/><path d="M60 44 L8 38"/><path d="M60 44 L112 38"/></g>'
+  + '<circle cx="60" cy="44" r="5" fill="#d4af37"/></svg>';
+
+var TEMPLATES = [
+ { id:1, name:"Royal Emerald", badge:"Best Seller", cats:["Luxury","Dark"], tags:["Emerald & Gold","Royal Arch"],
+   feats:["Envelope opening animation","Gold petals girte hain","Scratch card + countdown"],
+   groom:"Ahmed Khan", bride:"Ayesha Fatima", kicker:"The Wedding Of", dateLabel:"13 · 02 · 2027", dateISO:"2027-02-13T19:00:00",
+   venue:"The Crystal Marquee", city:"DHA Phase 6, Lahore", bismillah:true,
+   invite:"Allah ke fazal se hum apni shaadi ki khushi mein aapko shirkat ki dawat dete hain.",
+   events:[["Mehndi","Thu, 11 Feb 2027","7:00 PM"],["Barat","Sat, 13 Feb 2027","7:00 PM"],["Walima","Sun, 14 Feb 2027","8:00 PM"]],
+   bg:"radial-gradient(120% 80% at 50% 0%,#0d5c44 0%,#06392c 55%,#03231a 100%)", ink:"#ecd9a8", accent:"#d4af37",
+   sealBg:"linear-gradient(145deg,#d4af37,#9a741f)", sealInk:"#2a1e04", btnBg:"linear-gradient(135deg,#d4af37,#a87c24)", btnInk:"#fff",
+   namesFont:"'Great Vibes',cursive", namesSize:"3.1rem", particle:"petal", pColors:["#d4af37","#f4e3b2","#b8862f"] },
+ { id:2, name:"Midnight Sapphire", badge:"", cats:["Dark","Luxury"], tags:["Navy & Silver","Starry Night"],
+   feats:["Chamakte sitaare aur chaand","Dreamy night animation","Countdown + RSVP"],
+   groom:"Hassan Raza", bride:"Zainab Tariq", kicker:"Under The Stars", dateLabel:"20 · 02 · 2027", dateISO:"2027-02-20T19:00:00",
+   venue:"Pearl Continental", city:"Club Road, Karachi", bismillah:false,
+   invite:"Sitaaron bhari raat mein hum apni nayi zindagi ka aaghaz kar rahe hain — aapki maujoodgi hamari khushi dugni kar degi.",
+   events:[["Mehndi","Thu, 18 Feb 2027","7:30 PM"],["Barat","Sat, 20 Feb 2027","7:00 PM"],["Walima","Sun, 21 Feb 2027","8:00 PM"]],
+   bg:"linear-gradient(180deg,#050d24,#0a1c44 55%,#12295e)", ink:"#dbe6ff", accent:"#f3d98b",
+   sealBg:"linear-gradient(145deg,#f3d98b,#c9a24b)", sealInk:"#241a05", btnBg:"linear-gradient(135deg,#f3d98b,#c9a24b)", btnInk:"#241a05",
+   namesFont:"'Cormorant Garamond',serif", namesSize:"2.9rem", particle:"star", pColors:["#ffffff","#cfe0ff","#f3d98b"] },
+ { id:3, name:"Blush Rose Garden", badge:"", cats:["Floral","Pastel"], tags:["Blush Pink","Floral Corners"],
+   feats:["Gulaab ke phoolon wali border","Soft romantic animation","Countdown + venue map"],
+   groom:"Ali Hamza", bride:"Fatima Noor", kicker:"Together Forever", dateLabel:"06 · 03 · 2027", dateISO:"2027-03-06T19:00:00",
+   venue:"Rose Garden Marquee", city:"F-7, Islamabad", bismillah:false,
+   invite:"Phoolon ki tarah khilti hamari mohabbat ke is khaas din par aapko dil se dawat hai.",
+   events:[["Mehndi","Thu, 04 Mar 2027","7:00 PM"],["Barat","Sat, 06 Mar 2027","7:00 PM"],["Walima","Sun, 07 Mar 2027","8:00 PM"]],
+   bg:"linear-gradient(170deg,#fdf4f1,#f9e2dc 55%,#f3cfc6)", ink:"#8a4b57", accent:"#b76e79",
+   sealBg:"linear-gradient(145deg,#e8a7b4,#c4748a)", sealInk:"#fff", btnBg:"linear-gradient(135deg,#c4748a,#a3566a)", btnInk:"#fff",
+   namesFont:"'Dancing Script',cursive", namesSize:"3.3rem", particle:"petal", pColors:["#e8a7b4","#f6cdd5","#d97f96"] },
+ { id:4, name:"Maroon Velvet", badge:"", cats:["Traditional","Dark"], tags:["Deep Maroon","Traditional Frame"],
+   feats:["Bismillah ke saath riwayati andaaz","Sunehri frame design","Teeno events ki tafseel"],
+   groom:"Usman Ghani", bride:"Maryam Bibi", kicker:"Walima Reception", dateLabel:"27 · 02 · 2027", dateISO:"2027-02-27T19:00:00",
+   venue:"Shalimar Hall", city:"Bosan Road, Multan", bismillah:true,
+   invite:"Bismillah-ir-Rahman-ir-Rahim. Aapko hamare bete ki shaadi ki taqreeb mein shirkat ki pur-khuloos dawat di jati hai.",
+   events:[["Mehndi","Thu, 25 Feb 2027","7:00 PM"],["Barat","Sat, 27 Feb 2027","7:00 PM"],["Walima","Sun, 28 Feb 2027","8:00 PM"]],
+   bg:"radial-gradient(110% 80% at 50% 35%,#6d1424,#470c18 70%,#320711)", ink:"#f0d9a8", accent:"#d4af37",
+   sealBg:"linear-gradient(145deg,#d4af37,#9a741f)", sealInk:"#2a1e04", btnBg:"linear-gradient(135deg,#d4af37,#a87c24)", btnInk:"#fff",
+   namesFont:"'Playfair Display',serif", namesSize:"2.7rem", particle:"petal", pColors:["#d4af37","#e8a7b4","#f0d9a8"] },
+ { id:5, name:"Ivory Minimal", badge:"New", cats:["Modern"], tags:["Ivory White","Minimal Modern"],
+   feats:["Saaf suthra modern layout","Halki si elegant animation","Countdown + RSVP"],
+   groom:"Bilal Ahmed", bride:"Hira Shahid", kicker:"Save The Date", dateLabel:"13 · 03 · 2027", dateISO:"2027-03-13T19:00:00",
+   venue:"The Nishat Hotel", city:"Gulberg III, Lahore", bismillah:false,
+   invite:"Simplicity is the ultimate sophistication. Join us as we begin our forever.",
+   events:[["Mehndi","Thu, 11 Mar 2027","7:00 PM"],["Barat","Sat, 13 Mar 2027","7:00 PM"],["Walima","Sun, 14 Mar 2027","8:00 PM"]],
+   bg:"linear-gradient(180deg,#fbfaf7,#f3efe4)", ink:"#1c1c1c", accent:"#b8862f",
+   sealBg:"#1c1c1c", sealInk:"#f3efe4", btnBg:"#1c1c1c", btnInk:"#f3efe4",
+   namesFont:"'Josefin Sans',sans-serif", namesSize:"2.5rem", particle:"sparkle", pColors:["#b8862f","#d4af37","#cfc4a5"] },
+ { id:6, name:"Lavender Dream", badge:"", cats:["Pastel","Floral"], tags:["Lavender","Dreamy Circle"],
+   feats:["Narm lavender rang","Ghoomti hui ring animation","Countdown + music feel"],
+   groom:"Hamza Sheikh", bride:"Iqra Khalid", kicker:"A Dream Come True", dateLabel:"20 · 03 · 2027", dateISO:"2027-03-20T19:00:00",
+   venue:"Dream Valley Resort", city:"Murree Road, Islamabad", bismillah:false,
+   invite:"Khwabon jaisi is shaam mein hum apni zindagi ka naya safar shuru kar rahe hain — aap zaroor aayein.",
+   events:[["Mehndi","Thu, 18 Mar 2027","7:00 PM"],["Barat","Sat, 20 Mar 2027","7:00 PM"],["Walima","Sun, 21 Mar 2027","8:00 PM"]],
+   bg:"linear-gradient(170deg,#efe9fb,#ddd0f5 55%,#c9b6ee)", ink:"#4c3676", accent:"#6b4fa1",
+   sealBg:"linear-gradient(145deg,#8f6fc9,#6b4fa1)", sealInk:"#fff", btnBg:"linear-gradient(135deg,#8f6fc9,#6b4fa1)", btnInk:"#fff",
+   namesFont:"'Great Vibes',cursive", namesSize:"3.1rem", particle:"petal", pColors:["#b79ce0","#ffffff","#8f6fc9"] },
+ { id:7, name:"Mehndi Dhamaka", badge:"Fun", cats:["Festive","Traditional"], tags:["Teal & Yellow","Mehndi Special"],
+   feats:["Rang-birangi jhandiyan","Confetti dhamaka animation","Dholki / Mehndi ke liye best"],
+   groom:"Shahzaib", bride:"Mahnoor", kicker:"Mehndi Ki Raat", dateLabel:"05 · 02 · 2027", dateISO:"2027-02-05T19:00:00",
+   venue:"Green Valley Lawns", city:"Johar Town, Lahore", bismillah:false,
+   invite:"Dholki bajegi, mehndi lagegi, naach gaana hoga! Aap sab ko Mehndi ki raat mein shirkat ki dawat hai.",
+   events:[["Mayoun","Wed, 03 Feb 2027","5:00 PM"],["Mehndi","Fri, 05 Feb 2027","7:00 PM"],["Barat","Sun, 07 Feb 2027","7:00 PM"]],
+   bg:"linear-gradient(180deg,#0b7a6b,#075e52 70%,#054a40)", ink:"#fff7dd", accent:"#ffd94d",
+   sealBg:"linear-gradient(145deg,#ffd94d,#f0a832)", sealInk:"#5a3a00", btnBg:"linear-gradient(135deg,#ffd94d,#f0a832)", btnInk:"#5a3a00",
+   namesFont:"'Dancing Script',cursive", namesSize:"3.4rem", particle:"confetti", pColors:["#ffd94d","#ff8a3d","#ff5d8f","#4dd0c4"] },
+ { id:8, name:"Noir Gold Deco", badge:"Premium", cats:["Luxury","Dark","Modern"], tags:["Black & Gold","Art Deco"],
+   feats:["Art deco sunehri lines","Luxury black theme","Sparkle animation + countdown"],
+   groom:"Daniyal Mirza", bride:"Anaya Khan", kicker:"The Grand Celebration", dateLabel:"27 · 03 · 2027", dateISO:"2027-03-27T19:00:00",
+   venue:"Serena Hotel", city:"Khayaban-e-Suhrawardy, Islamabad", bismillah:false,
+   invite:"An evening of elegance awaits. Join us for a grand celebration of love and new beginnings.",
+   events:[["Mehndi","Thu, 25 Mar 2027","7:30 PM"],["Barat","Sat, 27 Mar 2027","7:00 PM"],["Walima","Sun, 28 Mar 2027","8:00 PM"]],
+   bg:"linear-gradient(180deg,#101013,#0b0b0d 60%,#000)", ink:"#e6cf8f", accent:"#d4af37",
+   sealBg:"linear-gradient(145deg,#d4af37,#9a741f)", sealInk:"#1a1204", btnBg:"linear-gradient(135deg,#d4af37,#a87c24)", btnInk:"#fff",
+   namesFont:"'Cinzel',serif", namesSize:"2.3rem", particle:"sparkle", pColors:["#d4af37","#f4e3b2","#ffffff"] },
+ { id:9, name:"Peach Boho Sunset", badge:"", cats:["Pastel","Modern"], tags:["Peach & Terracotta","Boho Arch"],
+   feats:["Sunset arch design","Warm boho feel","Countdown + venue details"],
+   groom:"Arslan Tariq", bride:"Nimra Aslam", kicker:"Golden Hour Wedding", dateLabel:"03 · 04 · 2027", dateISO:"2027-04-03T18:00:00",
+   venue:"Beach Luxury Hotel", city:"M.T. Khan Road, Karachi", bismillah:false,
+   invite:"Dhalte sooraj ki sunehri roshni mein hum apni mohabbat ka jashn manayenge — aapki shirkat ka intezaar rahega.",
+   events:[["Mehndi","Thu, 01 Apr 2027","6:30 PM"],["Barat","Sat, 03 Apr 2027","6:00 PM"],["Walima","Sun, 04 Apr 2027","8:00 PM"]],
+   bg:"linear-gradient(180deg,#fdeadd,#f9d3b8 60%,#f2bd97)", ink:"#7c4326", accent:"#c96f3b",
+   sealBg:"linear-gradient(145deg,#ee8a4e,#c96f3b)", sealInk:"#fff", btnBg:"linear-gradient(135deg,#ee8a4e,#c96f3b)", btnInk:"#fff",
+   namesFont:"'Cormorant Garamond',serif", namesSize:"3rem", particle:"petal", pColors:["#f6a96b","#ffffff","#ee8a4e"] },
+ { id:10, name:"Sage Botanical Nikah", badge:"", cats:["Floral","Modern"], tags:["Sage Green","Botanical Leaves"],
+   feats:["Bismillah + nikah ke liye khaas","Hare patton wali border","Saada aur pur-sukoon design"],
+   groom:"Ibrahim Khalil", bride:"Khadija Noor", kicker:"Nikah Ceremony", dateLabel:"10 · 04 · 2027", dateISO:"2027-04-10T16:00:00",
+   venue:"Community Hall", city:"Susan Road, Faisalabad", bismillah:true,
+   invite:"Allah ke naam se shuru. Aapko Nikah ki pur-sukoon taqreeb mein shirkat ki dawat di jati hai.",
+   events:[["Nikah","Sat, 10 Apr 2027","4:00 PM"],["Rukhsati","Sat, 10 Apr 2027","6:00 PM"],["Walima","Sun, 11 Apr 2027","8:00 PM"]],
+   bg:"linear-gradient(170deg,#f2f5ec,#e2ebd6 60%,#d2dfc0)", ink:"#3d5231", accent:"#58744a",
+   sealBg:"linear-gradient(145deg,#7d9b68,#58744a)", sealInk:"#fff", btnBg:"linear-gradient(135deg,#7d9b68,#58744a)", btnInk:"#fff",
+   namesFont:"'Playfair Display',serif", namesSize:"2.7rem", particle:"leaf", pColors:["#7d9b68","#a8bf97","#58744a"] }
+];
+
+function initials(t){ return t.groom.charAt(0) + " · " + t.bride.charAt(0); }
+function buyMsg(t){ return "Assalam-o-Alaikum! Mujhe '" + t.name + "' (Design " + t.id + ") invitation template buy karna hai. Price aur details bata dein."; }
+
+function ornament(id){
+  switch(id){
+    case 1: return '<div class="arch"></div>';
+    case 2: return '<div class="stars"></div><div class="moon"></div>';
+    case 3: return FLORAL.replace("%CLS%","tl") + FLORAL.replace("%CLS%","br");
+    case 4: return '<div class="frame"></div>';
+    case 5: return '<div class="big-amp">&amp;</div>';
+    case 6: return '<div class="blob b1"></div><div class="blob b2"></div><div class="ring"></div>';
+    case 7: return BUNTING + '<div class="dots"><i style="background:#ffd94d"></i><i style="background:#ff8a3d"></i><i style="background:#ff5d8f"></i><i style="background:#4dd0c4"></i><i style="background:#ffd94d"></i></div>';
+    case 8: return '<div class="deco"></div>' + SUNBURST;
+    case 9: return '<div class="sun"></div><div class="boho-arch"></div>';
+    case 10: return LEAF.replace("%CLS%","l") + LEAF.replace("%CLS%","r");
+    default: return "";
+  }
+}
+function previewInner(t){
+  var names;
+  if(t.id === 5){
+    names = t.groom.split(" ")[0] + '<br><span class="pv-amp">&amp;</span> ' + t.bride.split(" ")[0];
+  } else if(t.id === 8){
+    names = t.groom.split(" ")[0] + '<br><span class="pv-amp">&amp;</span><br>' + t.bride.split(" ")[0];
+  } else {
+    names = t.groom.split(" ")[0] + ' <span class="pv-amp">&amp;</span> ' + t.bride.split(" ")[0];
+  }
+  var bis = (t.id === 4 || t.id === 10) ? '<div class="bismillah">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْم</div>' : "";
+  return ornament(t.id)
+    + '<div class="pv-inner">' + bis
+    + '<div class="pv-kicker">' + t.kicker + '</div>'
+    + '<div class="pv-names">' + names + '</div>'
+    + '<div class="pv-rule"></div>'
+    + '<div class="pv-date">' + t.dateLabel + '</div>'
+    + '<div class="pv-venue">' + t.venue + '</div>'
+    + '</div>';
+}
+
+/* render cards */
+var grid = document.getElementById("grid");
+grid.innerHTML = TEMPLATES.map(function(t){
+  return '<article class="card" data-cats="' + t.cats.join(" ") + '">'
+    + '<div class="preview pv-' + t.id + '">'
+    + '<span class="pv-num">DESIGN ' + (t.id < 10 ? "0" + t.id : t.id) + '</span>'
+    + (t.badge ? '<span class="pv-badge">' + t.badge + '</span>' : "")
+    + previewInner(t)
+    + '</div>'
+    + '<div class="card-body"><h3>' + t.name + '</h3>'
+    + '<div class="tags">' + t.tags.map(function(x){ return '<span class="tag">' + x + '</span>'; }).join("") + '</div>'
+    + '<ul class="feats">' + t.feats.map(function(x){ return '<li>' + x + '</li>'; }).join("") + '</ul>'
+    + '<div class="card-actions">'
+    + '<button class="act act-demo" type="button" data-demo="' + t.id + '">▶ Live Demo</button>'
+    + '<a class="act act-buy" href="' + waLink(buyMsg(t)) + '" target="_blank" rel="noopener">Buy Now</a>'
+    + '</div></div></article>';
+}).join("");
+
+/* filters */
+var FILTERS = ["All","Luxury","Traditional","Modern","Floral","Dark","Pastel","Festive"];
+var filtersEl = document.getElementById("filters");
+filtersEl.innerHTML = FILTERS.map(function(f, i){
+  return '<button class="chip' + (i === 0 ? " active" : "") + '" type="button" data-filter="' + f + '">' + f + '</button>';
+}).join("");
+filtersEl.addEventListener("click", function(e){
+  var btn = e.target.closest("[data-filter]");
+  if(!btn) return;
+  filtersEl.querySelectorAll(".chip").forEach(function(c){ c.classList.remove("active"); });
+  btn.classList.add("active");
+  var f = btn.getAttribute("data-filter");
+  grid.querySelectorAll(".card").forEach(function(card){
+    var show = f === "All" || card.getAttribute("data-cats").split(" ").indexOf(f) !== -1;
+    card.classList.toggle("hidden", !show);
+  });
+});
+
+/* ---------- live demo ---------- */
+var demo = document.getElementById("demo");
+var countdownTimer = null;
+
+function particles(t){
+  var html = "", i, left, size, delay, dur, color;
+  if(t.particle === "star" || t.particle === "sparkle"){
+    for(i = 0; i < 42; i++){
+      left = Math.random() * 100; size = 2 + Math.random() * 3.5;
+      delay = Math.random() * 2.6; color = t.pColors[i % t.pColors.length];
+      html += '<span class="twinkle" style="left:' + left + '%;top:' + (Math.random() * 92) + '%;width:' + size + 'px;height:' + size + 'px;background:' + color + ';animation-delay:' + delay + 's"></span>';
+    }
+    return html;
+  }
+  for(i = 0; i < 26; i++){
+    left = Math.random() * 100; delay = Math.random() * 9; dur = 7 + Math.random() * 7;
+    color = t.pColors[i % t.pColors.length];
+    var shape;
+    if(t.particle === "confetti"){
+      shape = "width:8px;height:13px;border-radius:2px;";
+    } else if(t.particle === "leaf"){
+      shape = "width:11px;height:17px;border-radius:0 70% 0 70%;";
+    } else {
+      shape = "width:12px;height:16px;border-radius:70% 0 70% 0;";
+    }
+    html += '<span class="particle" style="left:' + left + '%;' + shape + 'background:' + color + ';opacity:.9;animation-duration:' + dur + 's;animation-delay:' + delay + 's"></span>';
+  }
+  return html;
+}
+
+function openDemo(t){
+  var light = [3,5,6,9,10].indexOf(t.id) !== -1;
+  var panelBg = light ? "rgba(255,255,255,.55)" : "rgba(255,255,255,.12)";
+  var panelBorder = light ? "rgba(0,0,0,.12)" : "rgba(255,255,255,.28)";
+  var namesHtml = t.groom + '<br><span style="font-family:\'Great Vibes\',cursive;font-size:.72em;color:' + t.accent + '">&amp;</span><br>' + t.bride;
+  var eventsHtml = t.events.map(function(ev){
+    return '<div class="d-event" style="background:' + panelBg + ';border-color:' + panelBorder + '">'
+      + '<div class="ev-name" style="color:' + t.accent + '">' + ev[0] + '</div>'
+      + '<div class="ev-day">' + ev[1] + '</div><div class="ev-time">' + ev[2] + '<br>' + t.venue + '</div></div>';
+  }).join("");
+
+  demo.style.background = t.bg;
+  demo.style.color = t.ink;
+  demo.innerHTML =
+    '<button class="demo-close" type="button" id="demoClose" aria-label="Demo band karein">✕</button>'
+    + '<div class="d-cover" id="dCover">' + particles(t)
+    + '<div class="d-seal" style="background:' + t.sealBg + ';color:' + t.sealInk + '">' + initials(t) + '</div>'
+    + '<div class="d-kicker">' + t.kicker + '</div>'
+    + '<div class="d-names" style="font-family:' + t.namesFont + ';font-size:' + t.namesSize + '">' + namesHtml + '</div>'
+    + '<div class="d-date">' + t.dateLabel + '</div>'
+    + '<button class="d-open" type="button" id="dOpen" style="background:' + t.btnBg + ';color:' + t.btnInk + '">Open Invitation</button>'
+    + '<div class="d-hint">✦ ' + t.name + ' design — sample demo ✦</div>'
+    + '</div>'
+    + '<div class="d-body" id="dBody">'
+    + '<section class="d-hero">' + particles(t)
+    + (t.bismillah ? '<div class="d-bismillah">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْم</div>' : "")
+    + '<div class="d-kicker">' + t.kicker + '</div>'
+    + '<div class="d-names" style="font-family:' + t.namesFont + ';font-size:' + t.namesSize + '">' + namesHtml + '</div>'
+    + '<div class="d-rule"></div>'
+    + '<p class="d-invite">' + t.invite + '</p>'
+    + '<div class="d-datebig">' + t.dateLabel + '</div>'
+    + '<div class="d-count" id="dCount">'
+    + '<div class="cell" style="background:' + panelBg + ';border-color:' + panelBorder + '"><div class="num" data-cd="d">–</div><div class="lab">Days</div></div>'
+    + '<div class="cell" style="background:' + panelBg + ';border-color:' + panelBorder + '"><div class="num" data-cd="h">–</div><div class="lab">Hours</div></div>'
+    + '<div class="cell" style="background:' + panelBg + ';border-color:' + panelBorder + '"><div class="num" data-cd="m">–</div><div class="lab">Minutes</div></div>'
+    + '<div class="cell" style="background:' + panelBg + ';border-color:' + panelBorder + '"><div class="num" data-cd="s">–</div><div class="lab">Seconds</div></div>'
+    + '</div></section>'
+    + '<section class="d-section"><h3>Events</h3><p class="d-sub">Teeno taqreebat ki tafseel — aapki shirkat ka intezaar rahega.</p>'
+    + '<div class="d-events">' + eventsHtml + '</div></section>'
+    + '<section class="d-section"><h3>Venue</h3><p class="d-sub">Taqreeb is jagah par hogi.</p>'
+    + '<div class="d-venue" style="background:' + panelBg + ';border-color:' + panelBorder + '">'
+    + '<div class="v-name">' + t.venue + '</div><div class="v-addr">' + t.city + '</div></div></section>'
+    + '<section class="d-final">'
+    + '<div class="d-names" style="font-family:' + t.namesFont + ';font-size:' + t.namesSize + '">' + namesHtml + '</div>'
+    + '<p>Aapki duaon aur shirkat ke muntazir hain. RSVP ke liye WhatsApp par jawab dein.</p>'
+    + '<a class="btn btn-wa" href="' + waLink("Assalam-o-Alaikum! Main " + t.groom + " aur " + t.bride + " ki shaadi mein shirkat karunga/karungi. Shukriya!") + '" target="_blank" rel="noopener">WhatsApp RSVP</a>'
+    + '</section>'
+    + '</div>'
+    + '<div class="demo-buybar">'
+    + '<button class="act act-demo" type="button" id="demoBack">← Designs</button>'
+    + '<a class="act act-buy" href="' + waLink(buyMsg(t)) + '" target="_blank" rel="noopener">Buy This Design — WhatsApp</a>'
+    + '</div>';
+
+  demo.classList.add("open");
+  demo.scrollTop = 0;
+  document.body.style.overflow = "hidden";
+
+  document.getElementById("demoClose").addEventListener("click", closeDemo);
+  document.getElementById("demoBack").addEventListener("click", closeDemo);
+  document.getElementById("dOpen").addEventListener("click", function(){
+    document.getElementById("dCover").classList.add("gone");
+    document.getElementById("dBody").classList.add("show");
+    demo.scrollTop = 0;
+    startCountdown(t);
+  });
+}
+
+function startCountdown(t){
+  clearInterval(countdownTimer);
+  var target = new Date(t.dateISO).getTime();
+  function tick(){
+    var diff = Math.max(0, target - Date.now());
+    var d = Math.floor(diff / 86400000);
+    var h = Math.floor(diff % 86400000 / 3600000);
+    var m = Math.floor(diff % 3600000 / 60000);
+    var s = Math.floor(diff % 60000 / 1000);
+    var set = function(k, v){
+      var el = demo.querySelector('[data-cd="' + k + '"]');
+      if(el) el.textContent = v;
+    };
+    set("d", d); set("h", h); set("m", m); set("s", s);
+  }
+  tick();
+  countdownTimer = setInterval(tick, 1000);
+}
+
+function closeDemo(){
+  demo.classList.remove("open");
+  demo.innerHTML = "";
+  document.body.style.overflow = "";
+  clearInterval(countdownTimer);
+}
+
+grid.addEventListener("click", function(e){
+  var btn = e.target.closest("[data-demo]");
+  if(!btn) return;
+  var id = parseInt(btn.getAttribute("data-demo"), 10);
+  var t = TEMPLATES.filter(function(x){ return x.id === id; })[0];
+  if(t) openDemo(t);
+});
+document.addEventListener("keydown", function(e){
+  if(e.key === "Escape" && demo.classList.contains("open")) closeDemo();
+});
+</script>
+</body>
+</html>
